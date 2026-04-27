@@ -2,8 +2,13 @@
 
 ## Setup
 1. Clone this repository by running `git clone https://github.com/khianvictorycalderon/asp-net-cors.git`
-2. Run `dotnet clean` to clean unnecessary things.
-3. Run `dotnet run` to test API response.
+2. Create an `.env` file that contains:
+    ```env
+    ALLOWED_ORIGINS=<your-frontend-origins-here>
+    ```
+    *NOTE: Comma separated, and no trailing slash*
+3. Run `dotnet clean` to clean unnecessary things.
+4. Run `dotnet run` to test API response.
 
 ## Prerequisites:
 - DotNet
