@@ -1,5 +1,8 @@
 # ASP Net CORS
 
+## Preview
+![Apixer Preview](preview.png)
+
 ## Setup
 1. Clone this repository by running `git clone https://github.com/khianvictorycalderon/asp-net-cors.git`
 2. Create an `.env` file that contains:
