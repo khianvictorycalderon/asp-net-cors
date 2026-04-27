@@ -8,5 +8,10 @@
 ## Prerequisites:
 - DotNet
 
+## Dependencies & Configuration
+The following is a list of installed dependencies and configuration settings used in this project.
+You don’t need to install anything manually, as all dependencies are already managed through `project-name.csproj`.
+This section is provided for reference only, to give you insight into how the project was set up.
+
 ## Dependencies:
 - `dotnet add package DotNetEnv`
