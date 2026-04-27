@@ -13,8 +13,12 @@
 3. Run `dotnet clean` to clean unnecessary things.
 4. Run `dotnet run` to test API response.
 
+---
+
 ## Prerequisites:
 - DotNet
+
+---
 
 ## Dependencies & Configuration
 The following is a list of installed dependencies and configuration settings used in this project.
