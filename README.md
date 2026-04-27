@@ -7,3 +7,6 @@
 
 ## Prerequisites:
 - DotNet
+
+## Dependencies:
+- `dotnet add package DotNetEnv`
