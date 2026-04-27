@@ -7,7 +7,7 @@ Env.Load();
 
 // Read allowed origins from .env
 var origins = Environment.GetEnvironmentVariable("ALLOWED_ORIGINS")
-    ?.split(",", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+    ?.Split(",", StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
     ?? Array.Empty<string>();
 
 builder.Services.AddCors(options => {
@@ -18,7 +18,7 @@ builder.Services.AddCors(options => {
     });
 });
 
-var app = builder.Builder();
+var app = builder.Build();
 app.UseCors("CorsPolicy");
 
 app.MapGet("/api", () => {
